@@ -26,4 +26,4 @@ Business owners and designated staff can stop SMS notifications by replying **ST
 
 ## Contact
 
-For privacy questions, contact Webbotra at **[Add Webbotra support email]**.
+For privacy questions, contact Webbotra through the existing email conversation for your business account.
