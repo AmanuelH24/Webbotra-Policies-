@@ -12,7 +12,7 @@ Message frequency varies based on the number of questions visitors submit throug
 
 ## Help and opt out
 
-Reply **HELP** for help. Reply **STOP** to stop Webbotra SMS notifications. After opting out, you will no longer receive notifications unless you enroll again. For support, contact Webbotra at **[Add Webbotra support email]**.
+Reply **HELP** for help. Reply **STOP** to stop Webbotra SMS notifications. After opting out, you will no longer receive notifications unless you enroll again. For support, contact Webbotra through the existing email conversation for your business account.
 
 ## Delivery
 
